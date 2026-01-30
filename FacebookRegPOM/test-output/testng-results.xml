@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2022-12-15T19:47:22Z" name="Default suite" finished-at="2022-12-15T19:47:37Z" duration-ms="14821">
+    <groups>
+    </groups>
+    <test started-at="2022-12-15T19:47:22Z" name="Default test" finished-at="2022-12-15T19:47:37Z" duration-ms="14821">
+      <class name="test.CreateNewAccountPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.CreateNewAccountPageTest@3a7442c7]" started-at="2022-12-15T14:47:20Z" name="setUp" finished-at="2022-12-15T14:47:22Z" duration-ms="1525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="clickCreateNewAccountBtn()[pri:0, instance:test.CreateNewAccountPageTest@3a7442c7]" started-at="2022-12-15T14:47:22Z" name="clickCreateNewAccountBtn" finished-at="2022-12-15T14:47:22Z" depends-on-methods="test.BaseTest.setUp" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCreateNewAccountBtn -->
+        <test-method signature="createnewaccountpageTest(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:0, instance:test.CreateNewAccountPageTest@3a7442c7]" started-at="2022-12-15T14:47:22Z" name="createnewaccountpageTest" data-provider="FBRegData" finished-at="2022-12-15T14:47:25Z" duration-ms="3098" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Kim]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Hue]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[HueKim@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Hue411!]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[January]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[13]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1995]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Female]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[N\A]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createnewaccountpageTest -->
+        <test-method signature="createnewaccountpageTest(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:0, instance:test.CreateNewAccountPageTest@3a7442c7]" started-at="2022-12-15T14:47:25Z" name="createnewaccountpageTest" data-provider="FBRegData" finished-at="2022-12-15T14:47:28Z" duration-ms="2982" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Mike ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Angelo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[AngeloMike@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Angelo251$]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[August]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[25]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1991]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Male]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[N\A]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createnewaccountpageTest -->
+        <test-method signature="createnewaccountpageTest(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:0, instance:test.CreateNewAccountPageTest@3a7442c7]" started-at="2022-12-15T14:47:28Z" name="createnewaccountpageTest" data-provider="FBRegData" finished-at="2022-12-15T14:47:31Z" duration-ms="2967" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Katarina]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Restova]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Restovakatarina@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Restova47#]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[November]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[21]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1998]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Female]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[N\A]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createnewaccountpageTest -->
+        <test-method signature="createnewaccountpageTest(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:0, instance:test.CreateNewAccountPageTest@3a7442c7]" started-at="2022-12-15T14:47:31Z" name="createnewaccountpageTest" data-provider="FBRegData" finished-at="2022-12-15T14:47:34Z" duration-ms="2736" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Dante]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Regis]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[RegisDante@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Regis123%]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[July]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1993]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Male]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[N\A]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createnewaccountpageTest -->
+        <test-method signature="createnewaccountpageTest(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:0, instance:test.CreateNewAccountPageTest@3a7442c7]" started-at="2022-12-15T14:47:34Z" name="createnewaccountpageTest" data-provider="FBRegData" finished-at="2022-12-15T14:47:37Z" duration-ms="2910" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Karen]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Dune]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[DuneKaren@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Dune666^]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[October]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[13]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1996]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Custom]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[They]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createnewaccountpageTest -->
+      </class> <!-- test.CreateNewAccountPageTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
